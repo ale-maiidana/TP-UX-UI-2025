@@ -1,0 +1,193 @@
+/* ----------------------------
+   PALETA Y VARIABLES
+----------------------------- */
+:root {
+    --color-fondo: #fff6fa;
+    --color-principal: #ffb7d5;
+    --color-acento: #ff4f9a;
+    --color-texto: #4a3b4f;
+    --color-blanco: #ffffff;
+
+    --shadow-soft: 0px 4px 10px rgba(255, 143, 184, 0.25);
+    --radius: 14px;
+
+    --font-main: 'Poppins', sans-serif;
+}
+
+/* ----------------------------
+   RESET
+----------------------------- */
+body, h1, h2, h3, p, a, img, section, article {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--color-fondo);
+    font-family: var(--font-main);
+    color: var(--color-texto);
+}
+
+/* ----------------------------
+   HEADER
+----------------------------- */
+header {
+    background: var(--color-principal);
+    padding: 10px 0;
+    box-shadow: var(--shadow-soft);
+}
+
+.header-icons-container .icons span {
+    color: var(--color-blanco);
+    font-size: 20px;
+    padding: 0 6px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+nav img {
+    width: 160px;
+}
+
+/* ----------------------------
+   BOTONES
+----------------------------- */
+.blogs-button, .blogs-button-solid {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: var(--radius);
+    text-decoration: none;
+    font-weight: 600;
+    transition: all .3s ease;
+}
+
+/* Botón contorno */
+.blogs-button {
+    color: var(--color-acento);
+    border: 2px solid var(--color-acento);
+    background: transparent;
+}
+
+.blogs-button:hover {
+    background: var(--color-acento);
+    color: var(--color-blanco);
+}
+
+/* Botón sólido */
+.blogs-button-solid {
+    background: var(--color-acento);
+    color: white;
+    border: none;
+}
+
+.blogs-button-solid:hover {
+    background: #e63e89;
+}
+
+/* ----------------------------
+   HOME HERO
+----------------------------- */
+.home-hero {
+    background-image: url('../assets/img/hero-nails.jpg'); /* si querés te hago este banner */
+    background-size: cover;
+    background-position: center;
+    padding: 110px 20px;
+    text-align: center;
+    color: white;
+    font-weight: 600;
+}
+
+.home-hero-content h1 {
+    font-size: 40px;
+    text-shadow: 0 3px 6px rgba(0,0,0,0.25);
+}
+
+.home-hero-content p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* ----------------------------
+   CONTENEDORES / GRID
+----------------------------- */
+
+.grid-container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.post-container {
+    background: white;
+    padding: 15px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+    margin-bottom: 30px;
+    transition: .3s ease;
+}
+
+.post-container:hover {
+    transform: translateY(-4px);
+}
+
+.post-container img {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+/* ----------------------------
+   DETALLE BLOG
+----------------------------- */
+.detalle-blog-contenido img {
+    width: 100%;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+    margin: 20px 0;
+}
+
+.detalle-blog-contenido h1 {
+    font-size: 34px;
+}
+
+.detalle-blog-contenido h3 {
+    color: var(--color-acento);
+    margin-top: 25px;
+}
+
+/* ----------------------------
+   PERFIL
+----------------------------- */
+.perfil-contenido {
+    text-align: center;
+}
+
+.perfil-pic {
+    width: 180px;
+    border-radius: 50%;
+    margin: 20px auto;
+    box-shadow: var(--shadow-soft);
+}
+
+.subtitulo-perfil {
+    margin-bottom: 20px;
+    color: var(--color-acento);
+    font-weight: 600;
+}
+
+/* ----------------------------
+   FOOTER
+----------------------------- */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    background: var(--color-principal);
+    color: white;
+    box-shadow: var(--shadow-soft);
+}
